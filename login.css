@@ -1,0 +1,233 @@
+body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #fff;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+            acolor: #222; 
+        }
+
+        .header-logo img {
+            height: 40px;
+            float: left;
+            margin-top: 20px; 
+            margin-bottom: 20px;
+            margin-left: -550px;
+        }
+
+        .login-card {
+            background-color: white;
+            padding: 25px 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            width: 100%;
+            max-width: 380px; 
+            box-sizing: border-box; 
+            text-align: left;
+        }
+
+        .login-card h1 {
+            font-size: 32px;
+            font-weight: bolder;
+            margin-bottom: 8px;
+            color: #222;
+        }
+
+        .login-card p.subtitle {
+            font-size: 14px;
+            color: #666;
+            margin-bottom: 25px;
+        }
+
+        .input-group {
+            margin-bottom: 15px;
+            position: relative; /* For the 'show' button */
+        }
+
+        .input-group label {
+            display: block;
+            font-size: 14px;
+            color: #555;
+            margin-bottom: 5px; /* Hidden in LinkedIn, but good for accessibility */
+        }
+
+        .input-group input {
+            width: 100%;
+            padding: 10px 12px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font-size: 16px;
+            box-sizing: border-box; /* Include padding in width */
+        }
+
+        .input-group input:focus {
+            outline: none;
+            border-color: #0a66c2;
+            box-shadow: 0 0 0 1px #0a66c2;
+        }
+
+        .password-toggle {
+            position: absolute;
+            right: 10px;
+            top: 50%;
+            transform: translateY(-50%);
+            background: none;
+            border: none;
+            color: #0a66c2;
+            font-size: 14px;
+            cursor: pointer;
+            padding: 5px;
+        }
+
+        .forgot-password {
+            display: block;
+            text-align: left;
+            margin-bottom: 20px;
+            text-decoration: none;
+            color: #0a66c2;
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        .sign-in-button {
+            width: 100%;
+            padding: 12px 20px;
+            background-color: #0a66c2;
+            color: white;
+            border: none;
+            border-radius: 25px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            margin-bottom: 20px;
+        }
+        .sign-in-button a{
+            text-decoration: none;
+            color: #fff;
+        }
+
+        .sign-in-button:hover {
+            background-color: #004182;
+        }
+
+        .or-div {
+            display: flex;
+            align-items: center;
+            text-align: center;
+            color: #777;
+            margin-bottom: 20px;
+            font-size: 14px;
+        }
+
+        .or-div::before,
+        .or-div::after {
+            content: '';
+            flex: 1;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        .or-divider:not(:empty)::before {
+            margin-right: .25em;
+        }
+
+        .or-divider:not(:empty)::after {
+            margin-left: .25em;
+        }
+
+        .apple-sign-in-button {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+            padding: 12px 20px;
+            border: 1px solid #777;
+            border-radius: 25px;
+            background-color: white;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            gap: 10px;
+            color: #555;
+        }
+
+        .apple-sign-in-button:hover {
+            background-color: #cfcccc;
+        }
+        .apple-sign-in-button img {
+            height: 20px;
+        }
+        .apple-sign-in-button a{
+            text-decoration: none;
+            color: #0a66c2;
+        }
+
+        .new-to-linkedin {
+            margin-top: 25px;
+            font-size: 14px;
+            color: #666;
+            text-align: center;
+        }
+
+        .new-to-linkedin a {
+            color: #0a66c2;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .footer-legal-bar {
+            margin-top: auto; /* Pushes footer to the bottom */
+            background-color: white;
+            padding: 20px 50px;
+            border-top: 1px solid #e0e0e0;
+            display: flex;
+            justify-content: center; /* Center the content within the bar */
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px; /* Space for wrapping items */
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        .footer-legal-bar .legal-links {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+        .footer-legal-bar .legal-links span {
+            font-size: 12px;
+            color: #777;
+            margin-top: -15px;
+        }
+
+        .footer-legal-bar .legal-links a {
+            text-decoration: none;
+            color: #777;
+            font-size: 12px;
+        }
+
+        .footer-legal-bar .legal-links a:hover {
+            text-decoration: underline;
+        }
+
+        .footer-legal-bar .language-selector {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .footer-legal-bar .language-selector span {
+            font-size: 12px;
+            color: #777;
+        }
+
+        .footer-legal-bar .language-selector select {
+            background-color: transparent;
+            border: none;
+            color: #777;
+            font-size: 12px;
+            padding: 5px;
+            cursor: pointer;
+        }

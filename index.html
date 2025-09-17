@@ -1,0 +1,235 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LinkedIn: Log In or Sign Up</title>
+    <link rel="stylesheet" href="landing.css">
+</head>
+<body>
+    <div class="header-container">
+        <div class="header-logo">
+            <img height="80px" src="../images-removebg-preview.png" alt="">
+        </div>
+        <div class="header-nav">
+            <div class="nav-item">
+                <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 -960 960 960" width="20px" fill="#FFFFFF"><path d="M288-288h288v-72H288v72Zm0-156h384v-72H288v72Zm0-156h384v-72H288v72Zm-72 456q-29.7 0-50.85-21.15Q144-186.3 144-216v-528q0-29.7 21.15-50.85Q186.3-816 216-816h528q29.7 0 50.85 21.15Q816-773.7 816-744v528q0 29.7-21.15 50.85Q773.7-144 744-144H216Zm0-72h528v-528H216v528Zm0-528v528-528Z"/></svg>
+                <span>Articles</span>
+            </div>
+            <div class="nav-item">
+                <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 -960 960 960" width="20px" fill="#FFFFFF"><path d="M96-192v-92q0-25.78 12.5-47.39T143-366q54-32 114.5-49T384-432q66 0 126.5 17T625-366q22 13 34.5 34.61T672-284v92H96Zm648 0v-92q0-42-19.5-78T672-421q39 8 75.5 21.5T817-366q22 13 34.5 34.67Q864-309.65 864-284v92H744ZM384-480q-60 0-102-42t-42-102q0-60 42-102t102-42q60 0 102 42t42 102q0 60-42 102t-102 42Zm336-144q0 60-42 102t-102 42q-8 0-15-.5t-15-2.5q25-29 39.5-64.5T600-624q0-41-14.5-76.5T546-765q8-2 15-2.5t15-.5q60 0 102 42t42 102ZM168-264h432v-20q0-6.47-3.03-11.76-3.02-5.3-7.97-8.24-47-27-99-41.5T384-360q-54 0-106 14t-99 42q-4.95 2.83-7.98 7.91-3.02 5.09-3.02 12V-264Zm216.21-288Q414-552 435-573.21t21-51Q456-654 434.79-675t-51-21Q354-696 333-674.79t-21 51Q312-594 333.21-573t51 21ZM384-264Zm0-360Z"/></svg>
+                <span>People</span>
+            </div>
+            <div class="nav-item">
+                <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 -960 960 960" width="20px" fill="#FFFFFF"><path d="M168-144q-29.7 0-50.85-21.15Q96-186.3 96-216v-480q0-29.7 21.15-50.85Q138.3-768 168-768h624q29.7 0 50.85 21.15Q864-725.7 864-696v480q0 29.7-21.15 50.85Q821.7-144 792-144H168Zm0-72h276v-480H168v480Zm348 0h276v-480H516v480Zm-300-72h180v-72H216v72Zm0-132h180v-72H216v72Zm0-132h180v-72H216v72Zm348 265h180v-72H564v72Zm0-132h180v-72H564v72Zm0-132h180v-72H564v72ZM444-216v-480 480Z"/></svg>
+                <span>Learning</span>
+            </div>
+            <div class="nav-item">
+                <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 -960 960 960" width="20px" fill="#FFFFFF"><path d="M168-144q-29.7 0-50.85-21.15Q96-186.3 96-216v-432q0-29.7 21.15-50.85Q138.3-720 168-720h168v-72.21Q336-822 357.18-843q21.17-21 50.91-21h144.17Q582-864 603-842.85q21 21.15 21 50.85v72h168q29.7 0 50.85 21.15Q864-677.7 864-648v432q0 29.7-21.15 50.85Q821.7-144 792-144H168Zm0-72h624v-432H168v432Zm240-504h144v-72H408v72ZM168-216v-432 432Z"/></svg>
+                <span>Jobs</span>
+            </div>
+            <div class="nav-item">
+                <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 -960 960 960" width="20px" fill="#FFFFFF"><path d="M384-144H216q-29.7 0-50.85-21.15Q144-186.3 144-216v-168q40-2 68-29.5t28-66.5q0-39-28-66.5T144-576v-168q0-29.7 21.15-50.85Q186.3-816 216-816h168q0-40 27.77-68 27.78-28 68-28Q520-912 548-884.16q28 27.84 28 68.16h168q29.7 0 50.85 21.15Q816-773.7 816-744v168q40 0 68 27.77 28 27.78 28 68Q912-440 884.16-412q-27.84 28-68.16 28v168q0 29.7-21.15 50.85Q773.7-144 744-144H576q-2-40-29.38-68t-66.5-28q-39.12 0-66.62 28-27.5 28-29.5 68Zm-168-72h112q20-45 61.5-70.5T480-312q49 0 90.5 25.5T632-216h112v-240h72q9.6 0 16.8-7.2 7.2-7.2 7.2-16.8 0-9.6-7.2-16.8-7.2-7.2-16.8-7.2h-72v-240H504v-72q0-9.6-7.2-16.8-7.2-7.2-16.8-7.2-9.6 0-16.8 7.2-7.2 7.2-7.2 16.8v72H216v112q45 20 70.5 61.5T312-480q0 50.21-25.5 91.6Q261-347 216-328v112Zm264-264Z"/></svg>
+                <span>Games</span>
+            </div>
+            <div class="nav-item" >
+                <svg class="getapp" xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 -960 960 960" width="20px" fill="#FFFFFF"><path d="M48-144v-72h864v72H48Zm120-120q-29.7 0-50.85-21.15Q96-306.3 96-336v-408q0-29.7 21.15-50.85Q138.3-816 168-816h624q29.7 0 50.85 21.15Q864-773.7 864-744v408q0 29.7-21.15 50.85Q821.7-264 792-264H168Zm0-72h624v-408H168v408Zm0 0v-408 408Z"/></svg>
+                <span>Get the app</span>
+            </div>
+        </div>
+        <div class="auth-buttons">
+            <div class="auth-button join-now" ><a href="signup.html">Join now</a></div>
+            <div class="auth-button sign-in"> <a href="login.html">Sign in</a></div>
+        </div>
+    </div>
+    <div class="main-content">
+        <div class="left-section">
+            <h1>Welcome to your professional community</h1>
+            <div class="signup-options">
+                <button class="google">
+                    <img height="10px" src="../download-removebg-preview.png" alt="Google logo">
+                    <a href="login.html">Continue with Google</a>
+                </button>
+                <button class="microsoft">
+                    <img height="10px" src="../Microsoft_logo.svg-removebg-preview.png" alt="Microsoft logo">
+                    <a href="login.html">Continue with Microsoft</a>
+                </button>
+                <button class="email">
+                    <a href="login.html">Sign in with email</a>
+                </button>
+            </div>
+            <p class="terms-text">
+                By clicking Continue to join or sign in, you agree to LinkedIn's
+                <a href="#">User Agreement</a>, <a href="#">Privacy Policy</a>, and <a href="#">Cookie Policy</a>.
+            </p>
+            <p class="new-to-linkedin">
+                New to LinkedIn? <a href="signup.html">Join now</a>
+            </p>
+        </div>
+        <div class="right-section">
+            <img src="../landing.svg" alt="LinkedIn Illustration">
+        </div>
+    </div>
+<section class="section-two">
+    	<div class="section-wrapper">
+        	<div class="content-area">
+            	  <div class="text-column">
+                	<h2>Explore collaborative articles</h2>
+                    <p>We're unlocking community knowledge in a new way. Experts add insights directly into each article, started with the help of AI.</p>
+                </div>
+            <div class="tags-column">
+                <div class="tag-button">Marketing</div>
+                <div class="tag-button">Public Administration</div>
+                <div class="tag-button">Healthcare</div>
+                <div class="tag-button">Engineering</div>
+                <br><div class="tag-button">IT Services</div>
+                <div class="tag-button">Sustainability</div>
+                <div class="tag-button">Business Administration</div>
+                <br><div class="tag-button">Telecommunications</div>
+                <div class="tag-button">HR Management</div>
+                <div class="tag-button show-all">Show all</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="section-wrapper">
+        <div class="content-area">
+            <div class="text-column">
+                <h2>Find the right job or internship for you</h2>
+            </div>
+            <div class="tags-column">
+                <div class="tag-button">Engineering</div>
+                <div class="tag-button">Business Development</div>
+                <div class="tag-button">Finance</div>
+                <div class="tag-button">Administrative Assistant</div>
+                <div class="tag-button">Retail Associate</div>
+                <div class="tag-button">Customer Service</div>
+                <div class="tag-button">Operations</div>
+                <div class="tag-button">Information Technology</div>
+                <div class="tag-button">Marketing</div>
+                <div class="tag-button">Human Resources</div>
+                <div class="show-more-button">Show more <span><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#000000"><path d="M480-344 240-584l56-56 184 184 184-184 56 56-240 240Z"/></svg></div>
+        </div>
+        </div>
+    </div>
+</section>
+<section class="Post">
+<h1>Post your job for millions of people to see</h1>
+<div class="Post-button">Post a Job</div>
+</section>
+<!-- <section>
+    <img src="" alt="Pic">
+    <img src="" alt="Pic">
+    <img src="" alt="Pic">
+</section> -->
+<section class="section-four">
+        <div class="feature-card">
+            <img src="../linked/seccton41.png" height="16px" class="illustration">
+            <h2>Connect with people who can help</h2>
+            <div class="button-style">Find people you know</div>
+        </div>
+
+        <div class="feature-card">
+            <img src="../linked/section42.png" height="16px" class="illustration">
+            <h2>Learn the skills you need to succeed</h2>
+            <select class="dropdown-style">
+                <option value="">Choose a topic to learn about</option>
+                <option value="marketing">Marketing</option>
+                <option value="sales">Sales</option>
+                <option value="leadership">Leadership</option>
+                <option value="data-science">Data Science</option>
+                <option value="web-dev">Web Development</option>
+            </select>
+        </div>
+</section>
+<section class="section-three">
+      <div class="footer-section">
+        <div class="footer-content">
+            <div class="footer-column">
+                <span class="footer-logo"><img src="../linked/linkedinnn.png" height="30px"></span>
+            </div>
+            <div class="footer-column">
+                <h3>General</h3>
+                <ul>
+                    <li><a href="#">Sign Up</a></li>
+                    <li><a href="#">Help Center</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Press</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Developers</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Browse LinkedIn</h3>
+                <ul>
+                    <li><a href="#">Learning</a></li>
+                    <li><a href="#">Jobs</a></li>
+                    <li><a href="#">Games</a></li>
+                    <li><a href="#">Salary</a></li>
+                    <li><a href="#">Mobile</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Products</a></li>
+                    <li><a href="#">Top Companies Hub</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Business Solutions</h3>
+                <ul>
+                    <li><a href="#">Talent</a></li>
+                    <li><a href="#">Marketing</a></li>
+                    <li><a href="#">Sales</a></li>
+                    <li><a href="#">Learning</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Directories</h3>
+                <ul>
+                    <li><a href="#">Members</a></li>
+                    <li><a href="#">Jobs</a></li>
+                    <li><a href="#">Companies</a></li>
+                    <li><a href="#">Featured</a></li>
+                    <li><a href="#">Learning</a></li>
+                    <li><a href="#">Posts</a></li>
+                    <li><a href="#">Articles</a></li>
+                    <li><a href="#">Schools</a></li>
+                    <li><a href="#">News</a></li>
+                    <li><a href="#">News Letters</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Products</a></li>
+                    <li><a href="#">Advice</a></li>
+                    <li><a href="#">People Search</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer-legal-bar">
+        <div class="left-info">
+            <span><img src="../linked/black link.png" height="30px"><svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 -960 960 960" width="20px" fill="#666666"><path d="M408-312h144q20.4 0 34.2-13.8Q600-339.6 600-360v-72h-72v48h-96v-192h96v48h72v-72q0-20.4-13.8-34.2Q572.4-648 552-648H408q-20.4 0-34.2 13.8Q360-620.4 360-600v240q0 20.4 13.8 34.2Q387.6-312 408-312Zm72.28 216Q401-96 331-126t-122.5-82.5Q156-261 126-330.96t-30-149.5Q96-560 126-629.5q30-69.5 82.5-122T330.96-834q69.96-30 149.5-30t149.04 30q69.5 30 122 82.5T834-629.28q30 69.73 30 149Q864-401 834-331t-82.5 122.5Q699-156 629.28-126q-69.73 30-149 30Zm-.28-72q130 0 221-91t91-221q0-130-91-221t-221-91q-130 0-221 91t-91 221q0 130 91 221t221 91Zm0-312Z"/></svg> 2025</span>
+            <a href="#">About</a>
+            <a href="#">Accessibility</a>
+            <a href="#">User Agreement</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Cookie Policy</a>
+            <a href="#">Copyright Policy</a>
+            <a href="#">Brand Policy</a>
+            <a href="#">Guest Controls</a>
+            <a href="#">Community Guidelines</a>
+        </div>
+        <div class="language-selector">
+            <span>Language</span>
+            <select>
+                <option>English</option>
+                <option>Hausa</option>
+                <option>Igbo</option>
+                <option>Yoruba</option>
+            </select>
+            <span>&#9662;</span>
+        </div>
+    </div>
+   </section>
+</body>
+</html>
+</body>
+</html>
